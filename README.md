@@ -1,32 +1,19 @@
-# Hi, I'm [AEMAMORN SUDPRASONG]
-
-### [Your role or what you're learning]
-
-I enjoy [your interests or the kind of problems you like solving]. I’m currently
-working on [a project, goal, or skill you’re developing].
-
-## About me
-
-- I’m currently learning [technology or topic]
-- I’m interested in [area, industry, or type of project]
-- Ask me about [topics you know well]
-
-## Skills and tools
-
-`[Language]` · `[Framework]` · `[Tool]` · `[Other skill]`
-
-## Featured projects
-
-- **[Project name]** — [What it does and what you contributed.]  
-  [View project](https://github.com/[username]/[repository])
-- **[Project name]** — [What it does and what you contributed.]  
-  [View project](https://github.com/[username]/[repository])
-
-## Get in touch
-
-- GitHub: [@[username]](https://github.com/[username])
-- [LinkedIn or portfolio](https://example.com)
-
----
-
-*Replace the bracketed text with your details. To show this on your GitHub profile, create a public repository named exactly after your GitHub username and put this README in it.*
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Aemamorn%20Sudprasong&fontSize=40" width="100%" />
+# Hi there 👋 I'm Aemamorn
+### 🎓 Digital Science and Technology Student
+**Faculty of Science at Sriracha**<br>
+**Kasetsart University, Sriracha Campus**
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge)
+![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
+</div>
+## 🚀 About Me
+- 📚 Studying Digital Science and Technology
+- 🌱 Just getting started on my coding journey
+- 🔍 Exploring different areas to find what I enjoy
+- 📫 Reach me: Aemamorn.su@ku.th
+<div align="center">
+✨ *Keep learning, keep building* ✨
+</div>
